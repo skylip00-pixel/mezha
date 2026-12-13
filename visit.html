@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись на просмотр | Межа</title>
+  <link rel="icon" href="assets/image5.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="container">
+    <a class="logo" href="index.html"><img src="assets/image5.svg" alt="">Межа</a>
+    <nav aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="questions.html">Вопросы</a>
+    </nav>
+    <a class="button outline" href="visit.html#visit-form"><span>Запись на просмотр</span><span>На просмотр</span></a>
+  </header>
+
+  <main class="container visit">
+    <h1>Запись на просмотр</h1>
+    <div class="booking">
+      <div>
+        <p>Выберите участок и оставьте телефон. Мы перезвоним, чтобы договориться о встрече.</p>
+        <form id="visit-form">
+          <label for="plot">Участок</label>
+          <select id="plot">
+            <option value="">Ещё выбираю</option>
+            <option value="kamenka">Каменка, 6 соток</option>
+            <option value="kudryashovsky">Кудряшовский, 10 соток</option>
+            <option value="krivodanovka">Криводановка, 12 соток</option>
+            <option value="razdolnoe">Раздольное, 8 соток</option>
+            <option value="baryshevo">Барышево, 9 соток</option>
+            <option value="morskoy">Морской, 15 соток</option>
+          </select>
+          <label for="visitor">Имя</label>
+          <input id="visitor" type="text" autocomplete="given-name" placeholder="Ваше имя" required maxlength="80">
+          <label for="phone">Телефон</label>
+          <input id="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required maxlength="22">
+          <button class="button" type="submit">Записаться</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+      <img src="assets/image1.jpg" alt="Общий вид посёлка и дорог">
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <a class="logo" href="index.html"><img src="assets/image5.svg" alt="">Межа</a>
+      <p>© Межа, 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
