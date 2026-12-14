@@ -33,6 +33,6 @@ form.onsubmit = function (event)
   }
   if (form.reportValidity())
   {
-    statusText.textContent = 'Данные заполнены верно. В учебной версии заявка не отправляется.';
+    statusText.textContent = 'Данные заполнены верно.';
   }
 };
